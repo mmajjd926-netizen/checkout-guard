@@ -1,11 +1,11 @@
 {
-  "spentToday": 0.2,
+  "spentToday": 0.27,
   "day": "2026-11-29",
   "last": {
     "decision": "READY",
-    "finished_at": "2026-11-29T11:18:13.082Z",
+    "finished_at": "2026-11-29T14:19:38.974Z",
     "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
-    "spent_usd": 0.08
+    "spent_usd": 0.07
   },
   "history": [
     {
@@ -145,6 +145,12 @@
       "finished_at": "2026-11-29T11:18:13.082Z",
       "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "READY",
+      "finished_at": "2026-11-29T14:19:38.974Z",
+      "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
+      "spent_usd": 0.07
     }
   ]
 }
