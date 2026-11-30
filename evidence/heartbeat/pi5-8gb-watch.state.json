@@ -1,11 +1,11 @@
 {
-  "spentToday": 0.53,
-  "day": "2026-11-29",
+  "spentToday": 0.08,
+  "day": "2026-11-30",
   "last": {
-    "decision": "READY",
-    "finished_at": "2026-11-29T23:18:49.167Z",
-    "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
-    "spent_usd": 0.1
+    "decision": "WAIT",
+    "finished_at": "2026-11-30T02:19:07.784Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+    "spent_usd": 0.08
   },
   "history": [
     {
@@ -169,6 +169,12 @@
       "finished_at": "2026-11-29T23:18:49.167Z",
       "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
       "spent_usd": 0.1
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-11-30T02:19:07.784Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+      "spent_usd": 0.08
     }
   ]
 }
