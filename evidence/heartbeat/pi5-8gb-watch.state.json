@@ -1,11 +1,11 @@
 {
-  "spentToday": 0.34,
+  "spentToday": 0.45,
   "day": "2026-11-30",
   "last": {
-    "decision": "READY",
-    "finished_at": "2026-11-30T11:18:29.570Z",
-    "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
-    "spent_usd": 0.08
+    "decision": "WAIT",
+    "finished_at": "2026-11-30T14:19:08.499Z",
+    "summary": "Not yet: Providers disagree: 80.00 GBP vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look.",
+    "spent_usd": 0.11
   },
   "history": [
     {
@@ -193,6 +193,12 @@
       "finished_at": "2026-11-30T11:18:29.570Z",
       "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-11-30T14:19:08.499Z",
+      "summary": "Not yet: Providers disagree: 80.00 GBP vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look.",
+      "spent_usd": 0.11
     }
   ]
 }
