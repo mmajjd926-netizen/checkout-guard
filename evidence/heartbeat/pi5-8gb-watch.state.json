@@ -1,11 +1,11 @@
 {
-  "spentToday": 0.19,
+  "spentToday": 0.31,
   "day": "2026-12-01",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-01T08:17:05.845Z",
-    "summary": "Not yet: No usable URL-safety answer (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!).",
-    "spent_usd": 0
+    "finished_at": "2026-12-01T11:18:59.303Z",
+    "summary": "Not yet: Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+    "spent_usd": 0.12
   },
   "history": [
     {
@@ -235,6 +235,12 @@
       "finished_at": "2026-12-01T08:17:05.845Z",
       "summary": "Not yet: No usable URL-safety answer (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!).",
       "spent_usd": 0
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-01T11:18:59.303Z",
+      "summary": "Not yet: Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+      "spent_usd": 0.12
     }
   ]
 }
