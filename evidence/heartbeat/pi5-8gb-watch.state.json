@@ -1,11 +1,11 @@
 {
-  "spentToday": 0.31,
+  "spentToday": 0.37,
   "day": "2026-12-02",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-02T08:18:20.097Z",
-    "summary": "Not yet: URL safety is \"Unknown\". Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
-    "spent_usd": 0.08
+    "finished_at": "2026-12-02T11:17:49.116Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+    "spent_usd": 0.06
   },
   "history": [
     {
@@ -283,6 +283,12 @@
       "finished_at": "2026-12-02T08:18:20.097Z",
       "summary": "Not yet: URL safety is \"Unknown\". Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-02T11:17:49.116Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+      "spent_usd": 0.06
     }
   ]
 }
