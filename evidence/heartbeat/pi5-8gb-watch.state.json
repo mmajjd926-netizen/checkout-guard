@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.21,
+  "spentToday": 0.33,
   "day": "2026-12-03",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-03T11:17:45.735Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
-    "spent_usd": 0.06
+    "finished_at": "2026-12-03T14:18:30.856Z",
+    "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
+    "spent_usd": 0.12
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-27T08:18:10.086Z",
-      "summary": "Not yet: URL safety is \"Unknown\". No Provider returned a price for this product and store. Providers disagree on stock: in stock per TxLens; out of stock per OFF SKU V0.",
-      "spent_usd": 0.1
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-27T11:17:47.753Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-03T11:17:45.735Z",
       "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
       "spent_usd": 0.06
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-03T14:18:30.856Z",
+      "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
+      "spent_usd": 0.12
     }
   ]
 }
