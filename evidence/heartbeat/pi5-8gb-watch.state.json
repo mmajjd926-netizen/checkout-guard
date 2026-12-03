@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.55,
+  "spentToday": 0.64,
   "day": "2026-12-03",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-03T20:18:26.167Z",
+    "finished_at": "2026-12-03T23:18:50.757Z",
     "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
-    "spent_usd": 0.1
+    "spent_usd": 0.09
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-27T17:18:27.388Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
-      "spent_usd": 0.05
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-27T20:17:13.692Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-03T20:18:26.167Z",
       "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
       "spent_usd": 0.1
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-03T23:18:50.757Z",
+      "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
+      "spent_usd": 0.09
     }
   ]
 }
