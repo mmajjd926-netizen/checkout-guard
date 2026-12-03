@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.15,
+  "spentToday": 0.21,
   "day": "2026-12-03",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-03T08:17:46.659Z",
-    "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment or engine call failed. Please try again.). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.).",
-    "spent_usd": 0.01
+    "finished_at": "2026-12-03T11:17:45.735Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
+    "spent_usd": 0.06
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-27T05:18:06.344Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-27T08:18:10.086Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-03T08:17:46.659Z",
       "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment or engine call failed. Please try again.). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.).",
       "spent_usd": 0.01
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-03T11:17:45.735Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in £, budget is in GBP; not converting silently.",
+      "spent_usd": 0.06
     }
   ]
 }
