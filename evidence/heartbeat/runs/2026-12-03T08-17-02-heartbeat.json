@@ -1,0 +1,435 @@
+{
+  "app": "checkout-guard",
+  "version": "0.1.0",
+  "order": {
+    "product": "Raspberry Pi 5 8GB",
+    "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+    "retailer": "thepihut.com",
+    "maxPrice": 180,
+    "currency": "GBP"
+  },
+  "started_at": "2026-12-03T08:17:02.491Z",
+  "finished_at": "2026-12-03T08:17:46.659Z",
+  "decision": {
+    "decision": "WAIT",
+    "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment or engine call failed. Please try again.). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.).",
+    "checks": [
+      {
+        "id": "url_safety",
+        "status": "wait",
+        "detail": "No usable URL-safety answer (HTTP 400: Payment or engine call failed. Please try again.).",
+        "sources": [
+          {
+            "purpose": "url_safety",
+            "miner": null,
+            "miner_id": null,
+            "receipt": null,
+            "signal_hash": null,
+            "cost_usd": 0,
+            "error": "HTTP 400: Payment or engine call failed. Please try again."
+          }
+        ]
+      },
+      {
+        "id": "price_found",
+        "status": "wait",
+        "detail": "No Provider returned a price for this product and store.",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": null,
+            "miner_id": null,
+            "receipt": null,
+            "signal_hash": null,
+            "cost_usd": 0,
+            "error": "HTTP 400: Payment or engine call failed. Please try again."
+          }
+        ]
+      },
+      {
+        "id": "in_stock",
+        "status": "wait",
+        "detail": "Stock is unknown (HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.).",
+        "sources": [
+          {
+            "purpose": "stock",
+            "miner": null,
+            "miner_id": null,
+            "receipt": null,
+            "signal_hash": null,
+            "cost_usd": 0,
+            "error": "HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again."
+          }
+        ]
+      },
+      {
+        "id": "returns",
+        "status": "info",
+        "detail": "Return window 30 days (receipt or proof of purchase; item be unused and in its original packaging; custom or made‑to‑order items (non‑returnable); final‑sale items; items must be in complete condition for a refund).",
+        "sources": [
+          {
+            "purpose": "returns",
+            "miner": "TxLens",
+            "miner_id": "6121",
+            "receipt": "0x7c226e60524e142a3c42b58ee4eea8f1823c7a216a7fa833d850a20298ee9ea6",
+            "signal_hash": "0xbf371e6eb72fb5890c9c5d68c69602e1f19fa357e7c6c4969abd0628f125284b",
+            "cost_usd": 0.01,
+            "error": null
+          }
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "cap_usd": 0.3,
+    "spent_usd": 0.01,
+    "calls": [
+      {
+        "purpose": "stock",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "Raspberry Pi 5 8GB",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:02.715Z",
+        "latency_ms": 3269
+      },
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 7310457 is the YAML id of miner shelf-truth, not a miner id: a miner's id is its on-chain registration id. Use 6213",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:02.720Z",
+        "latency_ms": 4879
+      },
+      {
+        "purpose": "price_ranked",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "Raspberry Pi 5 8GB",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: Payment or engine call failed. Please try again.",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:02.707Z",
+        "latency_ms": 9576
+      },
+      {
+        "purpose": "url_safety",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": null,
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: Payment or engine call failed. Please try again.",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:02.492Z",
+        "latency_ms": 12432
+      },
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6121",
+        "miner": "TxLens",
+        "delivery": "specialist",
+        "answer": {
+          "retailer": "thepihut.com",
+          "return_window_days": 30,
+          "conditions": [
+            "receipt or proof of purchase",
+            "item be unused and in its original packaging",
+            "custom or made‑to‑order items (non‑returnable)",
+            "final‑sale items",
+            "items must be in complete condition for a refund"
+          ],
+          "verified": true,
+          "sources": [
+            "https://support.thepihut.com/hc/en-us/articles/360015984058-2025-Christmas-Extended-Returns-Policy",
+            "https://azure-na-assets.contentstack.com/v3/assets/blta7903c6b840b702d/bltbbe62a7cfa576158/Return-Window-Exceptions.pdf?branch=us_mplearn",
+            "https://thepihut.com/pages/refund-policy"
+          ]
+        },
+        "field_status": {
+          "retailer": "ok",
+          "return_window_days": "ok",
+          "conditions": "ok",
+          "verified": "ok",
+          "sources": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "txlens",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x7c226e60524e142a3c42b58ee4eea8f1823c7a216a7fa833d850a20298ee9ea6"
+          }
+        ],
+        "signal_hash": "0xbf371e6eb72fb5890c9c5d68c69602e1f19fa357e7c6c4969abd0628f125284b",
+        "started_at": "2026-12-03T08:17:07.599Z",
+        "latency_ms": 23235
+      },
+      {
+        "purpose": "url_second",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": "83159274",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 83159274 is the YAML id of miner telegraph-intent-miner, not a miner id: a miner's id is its on-chain registration id. Use 6183",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:32.109Z",
+        "latency_ms": 1087
+      },
+      {
+        "purpose": "url_second",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": "20260828",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 20260828 is the YAML id of miner a1-preflight, not a miner id: a miner's id is its on-chain registration id. Use 6255",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:33.196Z",
+        "latency_ms": 1071
+      },
+      {
+        "purpose": "url_second",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": "771353",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 771353 is the YAML id of miner zk-url-guard, not a miner id: a miner's id is its on-chain registration id. Use 4900",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:34.267Z",
+        "latency_ms": 499
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 7310457 is the YAML id of miner shelf-truth, not a miner id: a miner's id is its on-chain registration id. Use 6213",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:35.441Z",
+        "latency_ms": 1061
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 20260828 is the YAML id of miner a1-preflight, not a miner id: a miner's id is its on-chain registration id. Use 6255",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:36.502Z",
+        "latency_ms": 1267
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "1900999010",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 1900999010 is the YAML id of miner metricwire-live-shelf-price, not a miner id: a miner's id is its on-chain registration id. Use 4986",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:37.769Z",
+        "latency_ms": 2745
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 7310457 is the YAML id of miner shelf-truth, not a miner id: a miner's id is its on-chain registration id. Use 6213",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:41.461Z",
+        "latency_ms": 1493
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "302",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 302 is the YAML id of miner chainsight-oracle, not a miner id: a miner's id is its on-chain registration id. Use 6204",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:42.954Z",
+        "latency_ms": 2470
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: 20260828 is the YAML id of miner a1-preflight, not a miner id: a miner's id is its on-chain registration id. Use 6255",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-03T08:17:45.424Z",
+        "latency_ms": 1231
+      }
+    ],
+    "paid_calls": 1,
+    "failed_calls": 13
+  }
+}
