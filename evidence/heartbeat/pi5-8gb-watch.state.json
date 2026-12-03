@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.07,
+  "spentToday": 0.14,
   "day": "2026-12-03",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-03T02:17:46.940Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+    "finished_at": "2026-12-03T05:17:50.787Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
     "spent_usd": 0.07
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-26T23:18:10.182Z",
-      "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per TxLens; out of stock per ChainSight — Universal Intelligence & Data Oracle.",
-      "spent_usd": 0.1
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-27T02:18:00.460Z",
@@ -306,6 +300,12 @@
       "decision": "WAIT",
       "finished_at": "2026-12-03T02:17:46.940Z",
       "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
+      "spent_usd": 0.07
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-03T05:17:50.787Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
       "spent_usd": 0.07
     }
   ]
