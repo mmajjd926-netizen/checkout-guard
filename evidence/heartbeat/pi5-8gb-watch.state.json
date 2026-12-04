@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.64,
-  "day": "2026-12-03",
+  "spentToday": 0.07,
+  "day": "2026-12-04",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-03T23:18:50.757Z",
-    "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
-    "spent_usd": 0.09
+    "finished_at": "2026-12-04T02:18:43.000Z",
+    "summary": "Not yet: Providers disagree: 99.00 ? vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look.",
+    "spent_usd": 0.07
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-27T20:17:13.692Z",
-      "summary": "Not yet: No usable URL-safety answer (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!).",
-      "spent_usd": 0
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-27T23:18:38.329Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-03T23:18:50.757Z",
       "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
       "spent_usd": 0.09
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-04T02:18:43.000Z",
+      "summary": "Not yet: Providers disagree: 99.00 ? vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look.",
+      "spent_usd": 0.07
     }
   ]
 }
