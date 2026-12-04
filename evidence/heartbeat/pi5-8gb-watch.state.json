@@ -3,17 +3,11 @@
   "day": "2026-12-04",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-04T17:18:56.193Z",
-    "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
-    "spent_usd": 0.09
+    "finished_at": "2026-12-04T20:17:31.642Z",
+    "summary": "Not yet: No usable URL-safety answer (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n).",
+    "spent_usd": 0
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-28T14:18:54.716Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
-      "spent_usd": 0.07
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-28T17:18:31.406Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-04T17:18:56.193Z",
       "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
       "spent_usd": 0.09
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-04T20:17:31.642Z",
+      "summary": "Not yet: No usable URL-safety answer (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n).",
+      "spent_usd": 0
     }
   ]
 }
