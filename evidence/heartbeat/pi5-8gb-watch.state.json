@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.09,
+  "spentToday": 0.12,
   "day": "2026-12-05",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-05T05:19:12.056Z",
-    "summary": "Not yet: Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
-    "spent_usd": 0.06
+    "finished_at": "2026-12-05T08:18:43.334Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+    "spent_usd": 0.03
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-29T02:18:29.987Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
-      "spent_usd": 0.04
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-29T05:18:29.494Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-05T05:19:12.056Z",
       "summary": "Not yet: Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
       "spent_usd": 0.06
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-05T08:18:43.334Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+      "spent_usd": 0.03
     }
   ]
 }
