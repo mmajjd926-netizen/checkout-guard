@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.35,
+  "spentToday": 0.38,
   "day": "2026-12-05",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-05T20:19:33.481Z",
-    "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=7730000 μUSDC + price=15000000 μUSDC > balance=22500000 μUSDC).",
-    "spent_usd": 0.09
+    "finished_at": "2026-12-05T23:19:19.488Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+    "spent_usd": 0.03
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-11-29T17:18:43.863Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
-      "spent_usd": 0.07
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-11-29T20:18:32.964Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-05T20:19:33.481Z",
       "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=7730000 μUSDC + price=15000000 μUSDC > balance=22500000 μUSDC).",
       "spent_usd": 0.09
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-05T23:19:19.488Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+      "spent_usd": 0.03
     }
   ]
 }
