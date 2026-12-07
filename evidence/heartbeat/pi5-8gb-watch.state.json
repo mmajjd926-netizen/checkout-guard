@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.17,
+  "spentToday": 0.22,
   "day": "2026-12-07",
   "last": {
-    "decision": "READY",
-    "finished_at": "2026-12-07T11:17:59.431Z",
-    "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
+    "decision": "WAIT",
+    "finished_at": "2026-12-07T14:18:29.171Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
     "spent_usd": 0.05
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-01T08:17:05.845Z",
-      "summary": "Not yet: No usable URL-safety answer (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"no-js ie8 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if gt IE 8]><!--> <html class=\"no-js\" lang=\"en-US\"> <!).",
-      "spent_usd": 0
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-01T11:18:59.303Z",
@@ -306,6 +300,12 @@
       "decision": "READY",
       "finished_at": "2026-12-07T11:17:59.431Z",
       "summary": "All checks passed. Waiting for your explicit approval; nothing has been bought.",
+      "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-07T14:18:29.171Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
       "spent_usd": 0.05
     }
   ]
