@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.22,
+  "spentToday": 0.3,
   "day": "2026-12-07",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-07T14:18:29.171Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
-    "spent_usd": 0.05
+    "finished_at": "2026-12-07T17:18:46.231Z",
+    "summary": "Not yet: Providers disagree: 168.00 $ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in $/GBP, budget is in GBP; not converting silently.",
+    "spent_usd": 0.08
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-01T11:18:59.303Z",
-      "summary": "Not yet: Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per ChainSight — Universal Intelligence & Data Oracle.",
-      "spent_usd": 0.12
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-01T14:18:41.251Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-07T14:18:29.171Z",
       "summary": "Not yet: Only one Provider priced it (GBP 168.00); a second opinion was not available.",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-07T17:18:46.231Z",
+      "summary": "Not yet: Providers disagree: 168.00 $ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in $/GBP, budget is in GBP; not converting silently.",
+      "spent_usd": 0.08
     }
   ]
 }
