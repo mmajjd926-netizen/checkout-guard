@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.28,
+  "spentToday": 0.34,
   "day": "2026-12-09",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-09T11:18:35.330Z",
-    "summary": "Not yet: No Provider returned a price for this product and store. Out of stock per ChainSight — Universal Intelligence & Data Oracle, ChainSight — Universal Intelligence & Data Oracle.",
-    "spent_usd": 0.05
+    "finished_at": "2026-12-09T14:18:14.568Z",
+    "summary": "Not yet: No Provider returned a price for this product and store. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+    "spent_usd": 0.06
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-03T08:17:46.659Z",
-      "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment or engine call failed. Please try again.). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Could not reach the Telegraph Engine. Check ENGINE_BASE_URL and try again.).",
-      "spent_usd": 0.01
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-03T11:17:45.735Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-09T11:18:35.330Z",
       "summary": "Not yet: No Provider returned a price for this product and store. Out of stock per ChainSight — Universal Intelligence & Data Oracle, ChainSight — Universal Intelligence & Data Oracle.",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-09T14:18:14.568Z",
+      "summary": "Not yet: No Provider returned a price for this product and store. Out of stock per ChainSight — Universal Intelligence & Data Oracle.",
+      "spent_usd": 0.06
     }
   ]
 }
