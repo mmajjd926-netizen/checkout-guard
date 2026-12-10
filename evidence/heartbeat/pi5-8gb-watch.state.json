@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.52,
+  "spentToday": 0.57,
   "day": "2026-12-10",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-10T20:17:50.518Z",
+    "finished_at": "2026-12-10T23:17:47.229Z",
     "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.06
+    "spent_usd": 0.05
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-04T17:18:56.193Z",
-      "summary": "Not yet: Providers disagree: 168.00 £ vs 168.00 GBP (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in £/GBP, budget is in GBP; not converting silently.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-04T20:17:31.642Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-10T20:17:50.518Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.06
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-10T23:17:47.229Z",
+      "summary": "Not yet: No Provider returned a price for this product and store.",
+      "spent_usd": 0.05
     }
   ]
 }
