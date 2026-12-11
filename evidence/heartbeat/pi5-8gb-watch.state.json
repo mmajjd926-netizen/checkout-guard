@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.57,
-  "day": "2026-12-10",
+  "spentToday": 0.08,
+  "day": "2026-12-11",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-10T23:17:47.229Z",
+    "finished_at": "2026-12-11T02:18:18.208Z",
     "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.05
+    "spent_usd": 0.08
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-04T20:17:31.642Z",
-      "summary": "Not yet: No usable URL-safety answer (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n). No Provider returned a price for this product and store. Stock is unknown (HTTP 400: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n).",
-      "spent_usd": 0
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-04T23:19:08.625Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-10T23:17:47.229Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-11T02:18:18.208Z",
+      "summary": "Not yet: No Provider returned a price for this product and store.",
+      "spent_usd": 0.08
     }
   ]
 }
