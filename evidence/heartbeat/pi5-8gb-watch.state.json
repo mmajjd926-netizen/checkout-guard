@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.4,
+  "spentToday": 0.44,
   "day": "2026-12-16",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-16T20:17:46.891Z",
+    "finished_at": "2026-12-16T23:18:34.636Z",
     "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.05
+    "spent_usd": 0.04
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-10T17:19:03.519Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-10T20:17:50.518Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-16T20:17:46.891Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-16T23:18:34.636Z",
+      "summary": "Not yet: No Provider returned a price for this product and store.",
+      "spent_usd": 0.04
     }
   ]
 }
