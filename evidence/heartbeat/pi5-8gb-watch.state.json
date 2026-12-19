@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.44,
-  "day": "2026-12-18",
+  "spentToday": 0.06,
+  "day": "2026-12-19",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-18T23:18:34.989Z",
+    "finished_at": "2026-12-19T02:18:25.576Z",
     "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.05
+    "spent_usd": 0.06
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-12T20:18:53.709Z",
-      "summary": "Not yet: URL safety is \"Unknown\". No Provider returned a price for this product and store.",
-      "spent_usd": 0.07
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-12T23:18:34.009Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-18T23:18:34.989Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-19T02:18:25.576Z",
+      "summary": "Not yet: No Provider returned a price for this product and store.",
+      "spent_usd": 0.06
     }
   ]
 }
