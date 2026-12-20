@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.07,
+  "spentToday": 0.14,
   "day": "2026-12-20",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-20T05:21:25.158Z",
-    "summary": "Not yet: No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=15210000 μUSDC + price=15000000 μUSDC > balance=25500000 μUSDC).",
-    "spent_usd": 0.01
+    "finished_at": "2026-12-20T08:17:57.276Z",
+    "summary": "Not yet: No Provider returned a price for this product and store.",
+    "spent_usd": 0.07
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-14T02:18:08.021Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.08
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-14T05:17:56.593Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-20T05:21:25.158Z",
       "summary": "Not yet: No Provider returned a price for this product and store. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=15210000 μUSDC + price=15000000 μUSDC > balance=25500000 μUSDC).",
       "spent_usd": 0.01
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-20T08:17:57.276Z",
+      "summary": "Not yet: No Provider returned a price for this product and store.",
+      "spent_usd": 0.07
     }
   ]
 }
