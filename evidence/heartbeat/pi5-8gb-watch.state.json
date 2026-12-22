@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.22,
+  "spentToday": 0.29,
   "day": "2026-12-22",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-22T08:17:58.584Z",
-    "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=16280000 μUSDC + price=15000000 μUSDC > balance=28500000 μUSDC). Only one Provider priced it (GBP 70.00); a second opinion was not available.",
-    "spent_usd": 0.08
+    "finished_at": "2026-12-22T11:18:04.856Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available.",
+    "spent_usd": 0.07
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-16T05:18:03.742Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.06
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-16T08:18:06.884Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-22T08:17:58.584Z",
       "summary": "Not yet: No usable URL-safety answer (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=16280000 μUSDC + price=15000000 μUSDC > balance=28500000 μUSDC). Only one Provider priced it (GBP 70.00); a second opinion was not available.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-22T11:18:04.856Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available.",
+      "spent_usd": 0.07
     }
   ]
 }
