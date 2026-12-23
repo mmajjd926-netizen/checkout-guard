@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.18,
+  "spentToday": 0.27,
   "day": "2026-12-23",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-23T08:18:00.662Z",
-    "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.08
+    "finished_at": "2026-12-23T11:18:34.439Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
+    "spent_usd": 0.09
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-17T05:17:51.182Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.05
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-17T08:17:57.945Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-23T08:18:00.662Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-23T11:18:34.439Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
+      "spent_usd": 0.09
     }
   ]
 }
