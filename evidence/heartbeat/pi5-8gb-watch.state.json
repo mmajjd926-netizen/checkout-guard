@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.09,
+  "spentToday": 0.15,
   "day": "2026-12-24",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-24T02:18:01.105Z",
-    "summary": "Not yet: Providers disagree: 79.99 $ vs 79.00 USD vs 75.00 $ (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in $/USD, budget is in GBP; not converting silently.",
-    "spent_usd": 0.09
+    "finished_at": "2026-12-24T05:18:08.357Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 49.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
+    "spent_usd": 0.06
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-17T23:18:38.084Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.06
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-18T02:18:23.833Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-24T02:18:01.105Z",
       "summary": "Not yet: Providers disagree: 79.99 $ vs 79.00 USD vs 75.00 $ (no two in the same currency within 5 %). Often a different variant, a stale page or a mislabelled currency; a person should look. Price quoted in $/USD, budget is in GBP; not converting silently.",
       "spent_usd": 0.09
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-24T05:18:08.357Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 49.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
+      "spent_usd": 0.06
     }
   ]
 }
