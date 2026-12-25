@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.27,
+  "spentToday": 0.36,
   "day": "2026-12-25",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-25T14:17:50.385Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
-    "spent_usd": 0.07
+    "finished_at": "2026-12-25T17:18:17.456Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per TxLens, TxLens.",
+    "spent_usd": 0.09
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-19T11:18:03.831Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.06
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-19T14:19:13.573Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-25T14:17:50.385Z",
       "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
       "spent_usd": 0.07
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-25T17:18:17.456Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per TxLens, TxLens.",
+      "spent_usd": 0.09
     }
   ]
 }
