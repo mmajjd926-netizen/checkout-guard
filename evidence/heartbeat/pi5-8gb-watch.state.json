@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.41,
+  "spentToday": 0.5,
   "day": "2026-12-26",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-26T14:19:58.395Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per SKU Available-To-Promise (ATP) Inventory Verifier, TxLens.",
-    "spent_usd": 0.1
+    "finished_at": "2026-12-26T17:18:14.194Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. No Provider stated when the price was observed.",
+    "spent_usd": 0.09
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-20T11:18:02.205Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-20T14:18:30.207Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-26T14:19:58.395Z",
       "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per SKU Available-To-Promise (ATP) Inventory Verifier, TxLens.",
       "spent_usd": 0.1
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-26T17:18:14.194Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. No Provider stated when the price was observed.",
+      "spent_usd": 0.09
     }
   ]
 }
