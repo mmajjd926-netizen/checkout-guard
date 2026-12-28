@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.49,
+  "spentToday": 0.57,
   "day": "2026-12-28",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-28T20:17:57.313Z",
-    "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.06
+    "finished_at": "2026-12-28T23:18:25.780Z",
+    "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+    "spent_usd": 0.08
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-22T17:17:37.509Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.05
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-22T20:18:26.383Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-28T20:17:57.313Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.06
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-28T23:18:25.780Z",
+      "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+      "spent_usd": 0.08
     }
   ]
 }

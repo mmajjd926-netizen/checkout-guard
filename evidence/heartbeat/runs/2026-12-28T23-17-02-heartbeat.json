@@ -1,0 +1,480 @@
+{
+  "app": "checkout-guard",
+  "version": "0.1.0",
+  "order": {
+    "product": "Raspberry Pi 5 8GB",
+    "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+    "retailer": "thepihut.com",
+    "maxPrice": 180,
+    "currency": "GBP"
+  },
+  "started_at": "2026-12-28T23:17:02.144Z",
+  "finished_at": "2026-12-28T23:18:25.780Z",
+  "decision": {
+    "decision": "WAIT",
+    "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+    "checks": [
+      {
+        "id": "url_safety",
+        "status": "pass",
+        "detail": "URL not listed by threat sources (0 detections).",
+        "sources": [
+          {
+            "purpose": "url_safety",
+            "miner": "Telegraph S2P2 Url Safe Miner",
+            "miner_id": "7533",
+            "receipt": "0xe8461402997436a9e7dcd0b947cd8a68d89219d37b9babe7c7ed82558b410130",
+            "signal_hash": "0xec51a669050a7506c9c897018d35162bc24bd51acda91d3efc35f1d752a747b8",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "price_found",
+        "status": "wait",
+        "detail": "No Provider returned a price for this product and store.",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": "PREFLIGHT Infrastructure Signals",
+            "miner_id": "6255",
+            "receipt": "0xfab20e436668f29a467c71b61c9bda0ca180c32f78406827110a8907adccc8b7",
+            "signal_hash": "0x9079a52c53f9219e62298c80016e4ff95e2ab8ca07e0545dfe7c44201e47a9ae",
+            "cost_usd": 0.01,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "in_stock",
+        "status": "wait",
+        "detail": "Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+        "sources": [
+          {
+            "purpose": "stock",
+            "miner": "AsuraProof Retail SKU Stock and GTIN Availability Verifier",
+            "miner_id": "6967",
+            "receipt": "0x08070aa25e040c8ff5b127006c8c48c27432f03422d7878096fc1a815b1cf35e",
+            "signal_hash": "0xf5b2bc0fbb8ddb9b7f8f9e793f54b4a0af8d1f340d598f305217a8e0a6646676",
+            "cost_usd": 0.01,
+            "error": null
+          },
+          {
+            "purpose": "stock_second",
+            "miner": "PREFLIGHT Infrastructure Signals",
+            "miner_id": "6255",
+            "receipt": "0x8a579f028363185b6aba423827134fa7e21a9eb19713bc3756e2faf5c4b21e38",
+            "signal_hash": "0xbfddd8aa2b05e9a0edbec6108f2bc49b92d6a6667a9966298c560ee2051f8d1c",
+            "cost_usd": 0.01,
+            "error": null
+          }
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "cap_usd": 0.3,
+    "spent_usd": 0.08,
+    "calls": [
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-28T23:17:02.295Z",
+        "latency_ms": 8727
+      },
+      {
+        "purpose": "price_ranked",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "Raspberry Pi 5 8GB",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6255",
+        "miner": "PREFLIGHT Infrastructure Signals",
+        "delivery": "specialist",
+        "answer": {
+          "price": null,
+          "currency": "GBP",
+          "product": "Raspberry Pi 5 - 8GB",
+          "store": "thepihut.com",
+          "date": "2026-12-28"
+        },
+        "field_status": {
+          "price": "rejected",
+          "currency": "ok",
+          "product": "ok",
+          "store": "ok",
+          "date": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "a1-preflight",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xfab20e436668f29a467c71b61c9bda0ca180c32f78406827110a8907adccc8b7"
+          }
+        ],
+        "signal_hash": "0x9079a52c53f9219e62298c80016e4ff95e2ab8ca07e0545dfe7c44201e47a9ae",
+        "started_at": "2026-12-28T23:17:02.288Z",
+        "latency_ms": 15152
+      },
+      {
+        "purpose": "stock",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "Raspberry Pi 5 8GB",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6967",
+        "miner": "AsuraProof Retail SKU Stock and GTIN Availability Verifier",
+        "delivery": "ranked_fallback",
+        "answer": {
+          "sku": "Raspberry Pi 5 8GB",
+          "retailer": "thepihut.com",
+          "in_stock": false,
+          "quantity": 0
+        },
+        "field_status": {
+          "sku": "ok",
+          "retailer": "ok",
+          "in_stock": "ok",
+          "quantity": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "asuraproof-sku-stock",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x08070aa25e040c8ff5b127006c8c48c27432f03422d7878096fc1a815b1cf35e"
+          }
+        ],
+        "signal_hash": "0xf5b2bc0fbb8ddb9b7f8f9e793f54b4a0af8d1f340d598f305217a8e0a6646676",
+        "started_at": "2026-12-28T23:17:02.291Z",
+        "latency_ms": 15188
+      },
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "7264",
+        "miner": "Gantang return-window",
+        "delivery": "ranked_fallback",
+        "answer": {
+          "retailer": "thepihut.com",
+          "return_window_days": null,
+          "conditions": null,
+          "verified": false,
+          "sources": null
+        },
+        "field_status": {
+          "retailer": "ok",
+          "return_window_days": "missing",
+          "conditions": "missing",
+          "verified": "ok",
+          "sources": "missing"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "gantang-return-window",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xfb3dbad5478a284c9e52d0b1e8bdf5692dc16f17b5eb03a9a39d4951cc281093"
+          }
+        ],
+        "signal_hash": "0x12b87c105aac6816501ec3f5ee1f0ba89e11fd57ddb0ac7095383fe3556fc700",
+        "started_at": "2026-12-28T23:17:11.022Z",
+        "latency_ms": 12490
+      },
+      {
+        "purpose": "url_safety",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "7533",
+        "miner": "Telegraph S2P2 Url Safe Miner",
+        "delivery": "specialist",
+        "answer": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "verdict": "Safe",
+          "detections": 0,
+          "summary": "SAFE. The domain thepihut.com is a legitimate, well-established retailer for Raspberry Pi hardware, and the Cloudflare Security DNS check confirms no association with malware or phishing. The resolved IP address 23.227.38.65 belongs to Shopify's infrastructure, which is consistent with the site's e-commerce operations. The URL structure is standard for a product page and shows no signs of typosquatting or malicious redirection."
+        },
+        "field_status": {
+          "url": "ok",
+          "verdict": "ok",
+          "detections": "ok",
+          "summary": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.02,
+        "receipts": [
+          {
+            "miner": "bc-s2p2-s38",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xe8461402997436a9e7dcd0b947cd8a68d89219d37b9babe7c7ed82558b410130"
+          },
+          {
+            "miner": "a1-preflight",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x933946d9c22fc703c81fd8973e8dcd4d442b96e38da15562acab60db5a74761b"
+          }
+        ],
+        "signal_hash": "0xec51a669050a7506c9c897018d35162bc24bd51acda91d3efc35f1d752a747b8",
+        "started_at": "2026-12-28T23:17:02.145Z",
+        "latency_ms": 54102
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-28T23:17:57.472Z",
+        "latency_ms": 1255
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6255",
+        "miner": "PREFLIGHT Infrastructure Signals",
+        "delivery": null,
+        "answer": {
+          "price": null,
+          "currency": "GBP",
+          "product": "Raspberry Pi 5 - 8GB",
+          "store": "thepihut.com",
+          "date": "2026-12-28"
+        },
+        "field_status": {
+          "price": "rejected",
+          "currency": "ok",
+          "product": "ok",
+          "store": "ok",
+          "date": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "a1-preflight",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x1ad2a57fc9b47ec11bceb983abed60b7a4cc14a6bdcd21d787a29e01f7305577"
+          }
+        ],
+        "signal_hash": "0xf09076cdbbc6f705350f3f72d65cf3c58b7d383b6c1a7046d653e9e43f605fd4",
+        "started_at": "2026-12-28T23:17:58.727Z",
+        "latency_ms": 6171
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "1900999010",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 1900999010",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-28T23:18:04.899Z",
+        "latency_ms": 564
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-28T23:18:06.719Z",
+        "latency_ms": 1829
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "302",
+        "ok": false,
+        "http": 503,
+        "error": "HTTP 503: miner chainsight-oracle does not serve intent SKU_IN_STOCK_GENERAL",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-28T23:18:08.549Z",
+        "latency_ms": 1421
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6255",
+        "miner": "PREFLIGHT Infrastructure Signals",
+        "delivery": null,
+        "answer": {
+          "sku": "SC1432",
+          "retailer": "thepihut.com",
+          "in_stock": true,
+          "quantity": null
+        },
+        "field_status": {
+          "sku": "ok",
+          "retailer": "ok",
+          "in_stock": "ok",
+          "quantity": "missing"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "a1-preflight",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x8a579f028363185b6aba423827134fa7e21a9eb19713bc3756e2faf5c4b21e38"
+          }
+        ],
+        "signal_hash": "0xbfddd8aa2b05e9a0edbec6108f2bc49b92d6a6667a9966298c560ee2051f8d1c",
+        "started_at": "2026-12-28T23:18:09.971Z",
+        "latency_ms": 7029
+      },
+      {
+        "purpose": "stock_third",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "9002",
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6121",
+        "miner": "TxLens",
+        "delivery": null,
+        "answer": {
+          "sku": "https://thepi",
+          "retailer": null,
+          "in_stock": null,
+          "quantity": null
+        },
+        "field_status": {
+          "sku": "ok",
+          "retailer": "missing",
+          "in_stock": "missing",
+          "quantity": "missing"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "txlens",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xe88e3ad71303ffaca94e6ee66c4916de1f4e76818e1add505974257dd93bb0fc"
+          }
+        ],
+        "signal_hash": "0x163916e2aec4128917ec780d9a614ab9713920ff4f18d68264975c1087b5bd34",
+        "started_at": "2026-12-28T23:18:17.000Z",
+        "latency_ms": 8774
+      }
+    ],
+    "paid_calls": 7,
+    "failed_calls": 5
+  }
+}
