@@ -3,17 +3,11 @@
   "day": "2026-12-28",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-28T05:18:03.617Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
-    "spent_usd": 0.08
+    "finished_at": "2026-12-28T08:17:11.153Z",
+    "summary": "Not yet: No usable URL-safety answer (HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n).",
+    "spent_usd": 0
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-22T02:18:30.702Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 60.00); a second opinion was not available.",
-      "spent_usd": 0.07
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-22T05:17:39.269Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-28T05:18:03.617Z",
       "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-28T08:17:11.153Z",
+      "summary": "Not yet: No usable URL-safety answer (HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n). No Provider returned a price for this product and store. Stock is unknown (HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.24.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n).",
+      "spent_usd": 0
     }
   ]
 }
