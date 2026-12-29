@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.57,
-  "day": "2026-12-28",
+  "spentToday": 0.08,
+  "day": "2026-12-29",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-28T23:18:25.780Z",
-    "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+    "finished_at": "2026-12-29T02:18:09.883Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
     "spent_usd": 0.08
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-22T20:18:26.383Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.07
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-22T23:17:54.305Z",
@@ -306,6 +300,12 @@
       "decision": "WAIT",
       "finished_at": "2026-12-28T23:18:25.780Z",
       "summary": "Not yet: No Provider returned a price for this product and store. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per AsuraProof Retail SKU Stock and GTIN Availability Verifier.",
+      "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-29T02:18:09.883Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
       "spent_usd": 0.08
     }
   ]
