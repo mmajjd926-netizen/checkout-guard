@@ -3,17 +3,11 @@
   "day": "2026-12-29",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-29T14:18:46.383Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
-    "spent_usd": 0.08
+    "finished_at": "2026-12-29T17:18:14.102Z",
+    "summary": "Not yet: No usable URL-safety answer (HTTP 503: node chain RPC unavailable: not accepting asks right now, retry shortly). No Provider returned a price for this product and store. Stock is unknown (HTTP 503: node chain RPC unavailable: not accepting asks right now, retry shortly).",
+    "spent_usd": 0
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-23T11:18:34.439Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 70.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-23T14:18:14.942Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-29T14:18:46.383Z",
       "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently.",
       "spent_usd": 0.08
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-29T17:18:14.102Z",
+      "summary": "Not yet: No usable URL-safety answer (HTTP 503: node chain RPC unavailable: not accepting asks right now, retry shortly). No Provider returned a price for this product and store. Stock is unknown (HTTP 503: node chain RPC unavailable: not accepting asks right now, retry shortly).",
+      "spent_usd": 0
     }
   ]
 }
