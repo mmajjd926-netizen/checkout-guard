@@ -1,0 +1,437 @@
+{
+  "app": "checkout-guard",
+  "version": "0.1.0",
+  "order": {
+    "product": "Raspberry Pi 5 8GB",
+    "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+    "retailer": "thepihut.com",
+    "maxPrice": 180,
+    "currency": "GBP"
+  },
+  "started_at": "2026-12-30T17:17:02.156Z",
+  "finished_at": "2026-12-30T17:17:41.328Z",
+  "decision": {
+    "decision": "WAIT",
+    "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=20760000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
+    "checks": [
+      {
+        "id": "url_safety",
+        "status": "pass",
+        "detail": "URL not listed by threat sources (0 detections).",
+        "sources": [
+          {
+            "purpose": "url_safety",
+            "miner": "Nusantara Desk — cross-checked deterministic intelligence",
+            "miner_id": "7086",
+            "receipt": "0x6f1cd66c6b6b3b1496221e6a7a947fd0677be316872769bf1966a117f2ae9ef0",
+            "signal_hash": "0xeffc87712c91529d448da82eb13d18751bfd10c611681665f44709aaecb78539",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "price_agreement",
+        "status": "wait",
+        "detail": "Only one Provider priced it (GBP 120.00); a second opinion was not available.",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": "AsuraProof Open Prices Retail Observation Oracle",
+            "miner_id": "6966",
+            "receipt": "0xa4aeedd01dd594b70642613b8de6cd1d46aa6fab03ba4e9d0313a653da88f015",
+            "signal_hash": "0xfead416027e1e9ea9198be00bab33c22dbcd93c3e888d6d72810bddbfe9e42c0",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "currency",
+        "status": "wait",
+        "detail": "Price quoted in USD, budget is in GBP; not converting silently.",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": "AsuraProof Open Prices Retail Observation Oracle",
+            "miner_id": "6966",
+            "receipt": "0xa4aeedd01dd594b70642613b8de6cd1d46aa6fab03ba4e9d0313a653da88f015",
+            "signal_hash": "0xfead416027e1e9ea9198be00bab33c22dbcd93c3e888d6d72810bddbfe9e42c0",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "price_fresh",
+        "status": "pass",
+        "detail": "Price observed 2026-12-30 (within 48 h).",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": "AsuraProof Open Prices Retail Observation Oracle",
+            "miner_id": "6966",
+            "receipt": "0xa4aeedd01dd594b70642613b8de6cd1d46aa6fab03ba4e9d0313a653da88f015",
+            "signal_hash": "0xfead416027e1e9ea9198be00bab33c22dbcd93c3e888d6d72810bddbfe9e42c0",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "within_budget",
+        "status": "pass",
+        "detail": "Price GBP 120.00 is within your limit of GBP 180.00.",
+        "sources": [
+          {
+            "purpose": "price_ranked",
+            "miner": "AsuraProof Open Prices Retail Observation Oracle",
+            "miner_id": "6966",
+            "receipt": "0xa4aeedd01dd594b70642613b8de6cd1d46aa6fab03ba4e9d0313a653da88f015",
+            "signal_hash": "0xfead416027e1e9ea9198be00bab33c22dbcd93c3e888d6d72810bddbfe9e42c0",
+            "cost_usd": 0.02,
+            "error": null
+          }
+        ]
+      },
+      {
+        "id": "in_stock",
+        "status": "wait",
+        "detail": "Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=20760000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
+        "sources": [
+          {
+            "purpose": "stock",
+            "miner": null,
+            "miner_id": null,
+            "receipt": null,
+            "signal_hash": null,
+            "cost_usd": 0,
+            "error": "HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=20760000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC"
+          }
+        ]
+      }
+    ]
+  },
+  "ledger": {
+    "cap_usd": 0.3,
+    "spent_usd": 0.05,
+    "calls": [
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:02.338Z",
+        "latency_ms": 1841
+      },
+      {
+        "purpose": "stock",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "Raspberry Pi 5 8GB",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": false,
+        "http": 400,
+        "error": "HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=20760000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:02.335Z",
+        "latency_ms": 4113
+      },
+      {
+        "purpose": "returns",
+        "intent": "RETURN_POLICY_VERIFY_GENERAL",
+        "params": {
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "7740",
+        "miner": "False Green: Return Policy",
+        "delivery": "specialist",
+        "answer": {
+          "retailer": "thepihut.com",
+          "return_window_days": null,
+          "conditions": [
+            "We could not read the return policy of this shop, so we give no number of days. Look for: the window and the day it starts, the rule for opened goods, a restocking fee, who pays the way back, and longer times for purchases before the holidays. We have the pages of 22 shops, for example Apple, IKEA, Nordstrom, Best Buy and Target."
+          ],
+          "verified": false,
+          "sources": null
+        },
+        "field_status": {
+          "retailer": "ok",
+          "return_window_days": "missing",
+          "conditions": "ok",
+          "verified": "ok",
+          "sources": "missing"
+        },
+        "warnings": [],
+        "cost_usd": 0.01,
+        "receipts": [
+          {
+            "miner": "false-green-returns",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xccfc2eaa9f20be45023cb0dd13d6641c7ef89114eb85def380b05e57120a5524"
+          }
+        ],
+        "signal_hash": "0x1265b908b7ef0730194fc1e3f19df84fe11e69207e9ce6c2175281e00bd8ec4d",
+        "started_at": "2026-12-30T17:17:04.180Z",
+        "latency_ms": 10310
+      },
+      {
+        "purpose": "price_ranked",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "Raspberry Pi 5 8GB",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "6966",
+        "miner": "AsuraProof Open Prices Retail Observation Oracle",
+        "delivery": "specialist",
+        "answer": {
+          "price": 120,
+          "currency": "USD",
+          "product": "Raspberry Pi 5 8GB",
+          "store": "thepihut.com",
+          "date": "2026-12-30"
+        },
+        "field_status": {
+          "price": "ok",
+          "currency": "ok",
+          "product": "ok",
+          "store": "ok",
+          "date": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.02,
+        "receipts": [
+          {
+            "miner": "asuraproof-shelf-oracle",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xa4aeedd01dd594b70642613b8de6cd1d46aa6fab03ba4e9d0313a653da88f015"
+          },
+          {
+            "miner": "metricwire-live-shelf-price",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x607352875bfa0855b75cbf75524feb18ba379be0f0a6a7769b1742a616452ab0"
+          }
+        ],
+        "signal_hash": "0xfead416027e1e9ea9198be00bab33c22dbcd93c3e888d6d72810bddbfe9e42c0",
+        "started_at": "2026-12-30T17:17:02.333Z",
+        "latency_ms": 20210
+      },
+      {
+        "purpose": "url_safety",
+        "intent": "URL_SAFE_GENERAL",
+        "params": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331"
+        },
+        "pinned_miner": null,
+        "ok": true,
+        "http": 200,
+        "error": null,
+        "miner_id": "7086",
+        "miner": "Nusantara Desk — cross-checked deterministic intelligence",
+        "delivery": "specialist",
+        "answer": {
+          "url": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "verdict": "Safe",
+          "detections": 0,
+          "summary": "thepihut.com: likely_safe (0/100)."
+        },
+        "field_status": {
+          "url": "ok",
+          "verdict": "ok",
+          "detections": "ok",
+          "summary": "ok"
+        },
+        "warnings": [],
+        "cost_usd": 0.02,
+        "receipts": [
+          {
+            "miner": "nusantara-desk",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0x6f1cd66c6b6b3b1496221e6a7a947fd0677be316872769bf1966a117f2ae9ef0"
+          },
+          {
+            "miner": "asuraproof-url-reputation",
+            "amount_uusdc": 10000,
+            "receipt_hash": "0xc8af27f521b6683e2a11967412bc486cd379abf58cd9ab92656b75d92aedf650"
+          }
+        ],
+        "signal_hash": "0xeffc87712c91529d448da82eb13d18751bfd10c611681665f44709aaecb78539",
+        "started_at": "2026-12-30T17:17:02.158Z",
+        "latency_ms": 23055
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:26.436Z",
+        "latency_ms": 1246
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": false,
+        "http": 503,
+        "error": "HTTP 503: could not route this question now, try again later",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:27.682Z",
+        "latency_ms": 5730
+      },
+      {
+        "purpose": "price_second",
+        "intent": "LIVE_SHELF_PRICE_GENERAL",
+        "params": {
+          "product": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "store": "thepihut.com"
+        },
+        "pinned_miner": "1900999010",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 1900999010",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:33.412Z",
+        "latency_ms": 364
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "7310457",
+        "ok": false,
+        "http": 404,
+        "error": "HTTP 404: miner not found: 7310457",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:34.977Z",
+        "latency_ms": 322
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "302",
+        "ok": false,
+        "http": 503,
+        "error": "HTTP 503: miner chainsight-oracle does not serve intent SKU_IN_STOCK_GENERAL",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:35.299Z",
+        "latency_ms": 339
+      },
+      {
+        "purpose": "stock_second",
+        "intent": "SKU_IN_STOCK_GENERAL",
+        "params": {
+          "sku": "https://thepihut.com/products/raspberry-pi-5?variant=42531604955331",
+          "retailer": "thepihut.com"
+        },
+        "pinned_miner": "20260828",
+        "ok": false,
+        "http": 503,
+        "error": "HTTP 503: could not route this question now, try again later",
+        "miner_id": null,
+        "miner": null,
+        "delivery": null,
+        "answer": null,
+        "field_status": null,
+        "warnings": [],
+        "cost_usd": 0,
+        "receipts": [],
+        "signal_hash": null,
+        "started_at": "2026-12-30T17:17:35.638Z",
+        "latency_ms": 5686
+      }
+    ],
+    "paid_calls": 3,
+    "failed_calls": 8
+  }
+}
