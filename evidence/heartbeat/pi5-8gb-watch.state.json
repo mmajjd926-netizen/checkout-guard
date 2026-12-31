@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.25,
+  "spentToday": 0.28,
   "day": "2026-12-31",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2026-12-31T20:17:49.536Z",
+    "finished_at": "2026-12-31T23:17:42.477Z",
     "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
-    "spent_usd": 0.04
+    "spent_usd": 0.03
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-25T17:18:17.456Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per TxLens, TxLens.",
-      "spent_usd": 0.09
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-25T20:17:56.384Z",
@@ -307,6 +301,12 @@
       "finished_at": "2026-12-31T20:17:49.536Z",
       "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
       "spent_usd": 0.04
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2026-12-31T23:17:42.477Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently.",
+      "spent_usd": 0.03
     }
   ]
 }
