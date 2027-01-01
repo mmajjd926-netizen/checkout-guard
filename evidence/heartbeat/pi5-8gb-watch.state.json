@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.24,
+  "spentToday": 0.29,
   "day": "2027-01-01",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2027-01-01T14:17:54.439Z",
-    "summary": "Not yet: No Provider returned a price for this product and store.",
-    "spent_usd": 0.03
+    "finished_at": "2027-01-01T17:17:58.421Z",
+    "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=21400000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
+    "spent_usd": 0.05
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-26T11:18:57.967Z",
-      "summary": "Not yet: No Provider returned a price for this product and store.",
-      "spent_usd": 0.08
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-26T14:19:58.395Z",
@@ -307,6 +301,12 @@
       "finished_at": "2027-01-01T14:17:54.439Z",
       "summary": "Not yet: No Provider returned a price for this product and store.",
       "spent_usd": 0.03
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2027-01-01T17:17:58.421Z",
+      "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=21400000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
+      "spent_usd": 0.05
     }
   ]
 }
