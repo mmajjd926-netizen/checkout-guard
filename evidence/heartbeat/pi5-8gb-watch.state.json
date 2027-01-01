@@ -1,19 +1,13 @@
 {
-  "spentToday": 0.29,
+  "spentToday": 0.38,
   "day": "2027-01-01",
   "last": {
     "decision": "WAIT",
-    "finished_at": "2027-01-01T17:17:58.421Z",
-    "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=21400000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
-    "spent_usd": 0.05
+    "finished_at": "2027-01-01T20:18:32.400Z",
+    "summary": "Not yet: URL safety is \"Unknown\". No Provider returned a price for this product and store.",
+    "spent_usd": 0.09
   },
   "history": [
-    {
-      "decision": "WAIT",
-      "finished_at": "2026-12-26T14:19:58.395Z",
-      "summary": "Not yet: Only one Provider priced it (GBP 79.99); a second opinion was not available. Price quoted in $, budget is in GBP; not converting silently. Providers disagree on stock: in stock per PREFLIGHT Infrastructure Signals; out of stock per SKU Available-To-Promise (ATP) Inventory Verifier, TxLens.",
-      "spent_usd": 0.1
-    },
     {
       "decision": "WAIT",
       "finished_at": "2026-12-26T17:18:14.194Z",
@@ -307,6 +301,12 @@
       "finished_at": "2027-01-01T17:17:58.421Z",
       "summary": "Not yet: Only one Provider priced it (GBP 120.00); a second opinion was not available. Price quoted in USD, budget is in GBP; not converting silently. Stock is unknown (HTTP 400: Payment was rejected: insufficient escrow for delivery: unbilled=21400000 μUSDC + price=20000000 μUSDC > balance=37500000 μUSDC).",
       "spent_usd": 0.05
+    },
+    {
+      "decision": "WAIT",
+      "finished_at": "2027-01-01T20:18:32.400Z",
+      "summary": "Not yet: URL safety is \"Unknown\". No Provider returned a price for this product and store.",
+      "spent_usd": 0.09
     }
   ]
 }
